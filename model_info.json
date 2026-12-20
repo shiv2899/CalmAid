@@ -1,0 +1,16 @@
+{
+  "model": "TF-IDF (1-2 gram, 10000 features) + Logistic Regression (C=5, class_weight=balanced)",
+  "dataset": "Emotions dataset for NLP (Kaggle)",
+  "train_size": 18000,
+  "test_size": 2000,
+  "test_accuracy": 0.8835,
+  "test_macro_f1": 0.8424,
+  "labels": [
+    "anger",
+    "fear",
+    "joy",
+    "love",
+    "sadness",
+    "surprise"
+  ]
+}
